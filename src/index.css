@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink text-paper font-sans antialiased;
+  }
+  ::selection {
+    @apply bg-sun text-ink;
+  }
+}
+
+@layer components {
+  /* Kalın, sıkışık editoryal başlık */
+  .headline {
+    @apply font-display uppercase leading-[0.86] tracking-tightest;
+  }
+  /* Küçük mono etiket: [bölüm adı] */
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.18em] text-muted;
+  }
+  /* Not defteri çizgileri */
+  .ruled {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 27px,
+      rgba(15, 14, 13, 0.12) 27px,
+      rgba(15, 14, 13, 0.12) 28px
+    );
+  }
+  /* Barkod */
+  .barcode {
+    background-image: repeating-linear-gradient(
+      90deg,
+      currentColor 0 2px,
+      transparent 2px 4px,
+      currentColor 4px 5px,
+      transparent 5px 8px,
+      currentColor 8px 11px,
+      transparent 11px 12px
+    );
+  }
+}
+
+/* Hareket hassasiyeti olan kullanıcılar için */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

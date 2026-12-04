@@ -1,0 +1,220 @@
+import type { Project } from '../types'
+
+/**
+ * Tüm proje içeriği burada. Metinleri, linkleri ve medya yollarını buradan düzenle.
+ * Medya: dosyayı public/media/<id>/ içine koy, sonra ilgili `src` alanını doldur.
+ * Örn: src: '/media/essa/ekran-kaydi.mp4'
+ */
+export const projects: Project[] = [
+  {
+    id: 'essa',
+    kind: 'kod',
+    color: 'tomato',
+    category: 'Mobil Uygulama · Yayında',
+    title: 'Essa Digital',
+    titleLang: 'en',
+    tagline: 'App Store & Google Play’de yayında dijital companion uygulaması',
+    org: 'JuniusTech',
+    role: 'Mobile Developer',
+    period: 'Eki 2025 – Haz 2026',
+    summary:
+      'App Store ve Google Play’de yayında olan cross-platform dijital companion uygulaması. Özellik geliştirmeden bildirim altyapısına, mağaza yayınından bakıma kadar uygulamanın tüm yaşam döngüsünde çalıştım.',
+    highlights: [
+      'React Native, Expo ve TypeScript ile production özellikleri geliştirdim ve bakımını yaptım.',
+      'FCM v1 ile push notification akışını ve arka plan konum servislerini entegre ettim.',
+      'Zustand ile state yönetimi, Firebase/Firestore ile veri katmanı kurdum.',
+      'Figma tasarımlarını UI/UX prensiplerine uygun, responsive ekranlara dönüştürdüm.',
+      'App Store Connect ve Google Play Console üzerinden signing ve release süreçlerini yürüttüm.',
+    ],
+    stack: [
+      'React Native',
+      'Expo',
+      'TypeScript',
+      'Zustand',
+      'Firebase',
+      'Firestore',
+      'FCM v1',
+      'Background Location',
+      'App Store Connect',
+      'Google Play Console',
+    ],
+    cover: '/media/essa/kapak.jpg',
+    media: [
+      { type: 'image', frame: 'phone', alt: 'Essa açılış ekranı', src: '/media/essa/acilis.jpg' },
+      // Ekran kaydı eklemek için: { type: 'video', frame: 'phone', alt: 'Essa ekran kaydı', src: '/media/essa/ekran-kaydi.mp4' },
+    ],
+    links: [
+      // { label: 'App Store', href: 'https://apps.apple.com/...' },
+      // { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=...' },
+    ],
+  },
+  {
+    id: 'evim',
+    kind: 'kod',
+    color: 'fern',
+    category: 'Mobil Uygulama · Ekip Stajı',
+    title: 'Evim',
+    tagline: 'Emlak ilanlarını keşfetmek için mobil uygulama',
+    org: 'OnlyJS & Yazılım.xyz',
+    role: 'Mobile Developer Intern',
+    period: 'Tem – Ağu 2024',
+    summary:
+      'Gerçek bir ekip içinde geliştirilen emlak mobil uygulaması. Figma tasarımlarından yeniden kullanılabilir bileşenler çıkarıp REST API’lerle bağladım.',
+    highlights: [
+      'React Native ve TypeScript ile uygulama ekranları geliştirdim.',
+      'Figma’dan yeniden kullanılabilir UI bileşenleri çıkardım.',
+      'React Navigation ile ekran akışlarını, Zustand ile state’i kurguladım.',
+      'RESTful API entegrasyonlarını Postman ile test ederek bağladım.',
+    ],
+    stack: ['React Native', 'Expo', 'TypeScript', 'React Navigation', 'Zustand', 'React Hooks', 'REST API'],
+    cover: '/media/evim/kapak.jpg',
+    media: [
+      { type: 'image', frame: 'phone', alt: 'Evim karşılama ekranı — “Hadi Başlayalım”', src: '/media/evim/acilis.jpg' },
+      // Ekran kaydı eklemek için: { type: 'video', frame: 'phone', alt: 'Evim ekran kaydı', src: '/media/evim/ekran-kaydi.mp4' },
+    ],
+  },
+  {
+    id: 'okuyucu-kulubu',
+    kind: 'kod',
+    color: 'sun',
+    category: 'Full-Stack · AI-assisted',
+    title: 'Okuyucu Kulübü',
+    org: 'Kişisel proje',
+    role: 'Full-Stack Developer · AI-assisted',
+    summary:
+      'Bir kitap kulübünün ortak kütüphanesini yönetmek için web ve API uygulaması. Docker monorepo içinde modern bir Bun + Elysia.js yığını kullandım. Backend tarafını AI-assisted bir iş akışıyla (Cursor, Claude) geliştirdim.',
+    highlights: [
+      'Bun ve Elysia.js ile API katmanını kurdum.',
+      'Prisma + PostgreSQL ile veri modelini tasarladım.',
+      'Redis/Valkey ile önbellek katmanı ekledim.',
+      'Docker monorepo yapısıyla web ve API’yi birlikte çalıştırdım.',
+    ],
+    stack: ['Bun', 'Elysia.js', 'Prisma', 'PostgreSQL', 'Redis / Valkey', 'Docker', 'AI-assisted · Cursor & Claude'],
+    tagline: 'Kitap kulüpleri için ortak kütüphane: ödünç ver, takip et, gönder, takas et',
+    cover: '/media/okuyucu-kulubu/kapak.jpg',
+    media: [
+      {
+        type: 'image',
+        frame: 'wide',
+        alt: 'Okuyucu Kulübü — A shared library for book clubs: Lend, Track, Ship, Swap',
+        src: '/media/okuyucu-kulubu/arayuz.jpg',
+      },
+    ],
+  },
+  {
+    id: 'invora',
+    kind: 'icerik',
+    color: 'sky',
+    category: 'Marka · Tanıtım Videosu',
+    title: 'Invora Digital',
+    titleLang: 'en',
+    tagline: 'Ajansın ürünlerini tek akışta anlatan marka tanıtım videosu',
+    org: 'Invora Digital Technologies',
+    role: 'Video Kurgu & Motion',
+    summary:
+      'Invora Digital Technologies — yapay zekâ, VR/AR ve yazılım alanında “fikirleri dijital ürünlere dönüştüren” ekip. SınavTeşhis, UDES ve MarginLane’i tek bir marka hikâyesinde bir araya getiren tanıtım videosu.',
+    highlights: [
+      'Üç ürünü (SınavTeşhis, UDES, MarginLane) tek bir marka akışında kurguladım.',
+      'Ürün ekranlarını ve logo animasyonlarını yatay formatta motion tasarıma dönüştürdüm.',
+    ],
+    stack: ['Figma', 'HyperFrames', 'FFmpeg', 'ElevenLabs', 'Canva'],
+    cover: '/media/invora/kapak.jpg',
+    media: [
+      {
+        type: 'video',
+        frame: 'wide',
+        alt: 'Invora Digital marka tanıtım videosu',
+        src: '/media/invora/tanitim.mp4',
+        poster: '/media/invora/poster.jpg',
+      },
+    ],
+    // links: [{ label: 'invoradigital.com', href: 'https://invoradigital.com' }],
+  },
+  {
+    id: 'udes',
+    kind: 'icerik',
+    color: 'grape',
+    category: 'Sosyal Medya · Video',
+    title: 'UDES',
+    tagline: 'Deneyimsel öğrenme platformu için Reels ve reklam içerikleri',
+    org: 'Invora Digital',
+    role: 'İçerik & Video Üretimi',
+    summary:
+      'udesedu.com — deneyimsel öğrenme ve eğitim platformu için LinkedIn, Instagram ve Facebook içerik kurgusu, tanıtım videoları ve görsel pazarlama varlıkları.',
+    highlights: [
+      'Platformlara göre içerik kurgusu ve paylaşım akışı hazırladım.',
+      'Instagram Reels ve LinkedIn için tanıtım videoları ürettim.',
+      'Reklam ve gönderi görsellerini tasarladım.',
+    ],
+    stack: ['Figma', 'Canva', 'ElevenLabs', 'FFmpeg', 'HyperFrames', 'Blender'],
+    cover: '/media/udes/kapak.jpg',
+    media: [
+      {
+        type: 'video',
+        frame: 'phone',
+        alt: 'UDES Reels videosu: atom modelleri, adım adım görevler ve öğretmen paneli',
+        src: '/media/udes/reels.mp4',
+        poster: '/media/udes/poster.jpg',
+      },
+    ],
+    links: [{ label: 'udesedu.com', href: 'https://udesedu.com' }],
+  },
+  {
+    id: 'marginlane',
+    kind: 'icerik',
+    color: 'rose',
+    category: 'Sosyal Medya · Görsel',
+    title: 'MarginLane',
+    titleLang: 'en',
+    tagline: 'Ürün eşleştirme ve 14 günlük deneme sunumu için kampanya içerikleri',
+    org: 'Invora Digital',
+    role: 'İçerik & Görsel Tasarım',
+    summary:
+      'Ürün eşleştirme özelliği ve 14 günlük deneme sunumuyla öne çıkan MarginLane için sosyal medya içerikleri, tanıtım videoları ve görsel varlıklar.',
+    highlights: [
+      'Ürünün değer önerisini kısa, net görsellere dönüştürdüm.',
+      '14 günlük deneme kampanyası için video ve gönderi serisi ürettim.',
+      'Instagram ve LinkedIn formatlarına göre uyarlamalar hazırladım.',
+    ],
+    stack: ['Figma', 'Canva', 'ElevenLabs', 'FFmpeg', 'HyperFrames'],
+    cover: '/media/marginlane/kapak.jpg',
+    media: [
+      {
+        type: 'video',
+        frame: 'wide',
+        alt: 'MarginLane “How it works” videosu: yükle, eşleştir, zenginleştir, hesapla, skorla',
+        src: '/media/marginlane/tanitim.mp4',
+        poster: '/media/marginlane/poster.jpg',
+      },
+    ],
+  },
+  {
+    id: 'sinavteshis',
+    kind: 'icerik',
+    color: 'tomato',
+    category: 'Sosyal Medya · Video',
+    title: 'SınavTeşhis',
+    tagline: 'Adaylar için yapay zeka destekli analiz ve rapor platformu',
+    org: 'Invora Digital',
+    role: 'İçerik & Video Üretimi',
+    summary:
+      'sinavteshis.com — sınava hazırlanan adaylara yapay zeka destekli analiz, kişiselleştirilmiş rapor ve panel takibi sunan platform için tanıtım içerikleri.',
+    highlights: [
+      'Analiz, rapor ve panel özelliklerini anlatan tanıtım videoları ürettim.',
+      'Aday odaklı sosyal medya içerik kurgusu hazırladım.',
+      'Ürün ekranlarından görsel pazarlama varlıkları tasarladım.',
+    ],
+    stack: ['Figma', 'Canva', 'ElevenLabs', 'FFmpeg', 'HyperFrames'],
+    cover: '/media/sinavteshis/kapak.jpg',
+    media: [
+      {
+        type: 'video',
+        frame: 'square',
+        alt: 'SınavTeşhis tanıtım videosu: kazanım teşhis haritası, bildirimler ve 7 günlük rota',
+        src: '/media/sinavteshis/tanitim.mp4',
+        poster: '/media/sinavteshis/poster.jpg',
+      },
+    ],
+    links: [{ label: 'sinavteshis.com', href: 'https://sinavteshis.com' }],
+  },
+]
