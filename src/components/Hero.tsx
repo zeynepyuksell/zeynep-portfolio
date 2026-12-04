@@ -130,7 +130,7 @@ export default function Hero() {
               href="#projeler"
               className="rounded-full bg-paper px-6 py-3 text-sm font-semibold text-ink transition-transform hover:-translate-y-0.5"
             >
-              Projeleri gör →
+              İşlerimi gör →
             </a>
             {profile.cv ? (
               <a

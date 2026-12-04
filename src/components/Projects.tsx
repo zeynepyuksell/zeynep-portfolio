@@ -31,7 +31,7 @@ export default function Projects({ projects, onOpen }: Props) {
         <div>
           <p className="eyebrow">[ biletini seç ]</p>
           <h2 id="projeler-baslik" className="headline mt-5 text-6xl text-paper md:text-8xl">
-            Projeler
+            İşlerim
           </h2>
           <p className="mt-5 max-w-md text-paper/75">
             Mavi biletler yazılım, pembe biletler dijital pazarlama işleri. Detay için bilete tıkla.

@@ -42,8 +42,12 @@ export const projects: Project[] = [
     ],
     cover: '/media/essa/kapak.jpg',
     media: [
-      { type: 'image', frame: 'phone', alt: 'Essa açılış ekranı', src: '/media/essa/acilis.jpg' },
-      // Ekran kaydı eklemek için: { type: 'video', frame: 'phone', alt: 'Essa ekran kaydı', src: '/media/essa/ekran-kaydi.mp4' },
+      { type: 'image', frame: 'phone', alt: 'Essa ana ekranı: Dijital Refakatçi, İlaçlarım, Acil Arama Listesi, Takvim ve Acil Durum butonu', src: '/media/essa/ana-ekran.jpg' },
+      { type: 'image', frame: 'phone', alt: 'Acil durum çağrısı: konum bilgisiyle acil durum listesindeki kişilere gönderim onayı', src: '/media/essa/acil-durum.jpg' },
+      { type: 'image', frame: 'phone', alt: 'Yeni ilaç ekleme: kullanım periyodu, başlangıç tarihi, süre ve saat', src: '/media/essa/yeni-ilac.jpg' },
+      { type: 'image', frame: 'phone', alt: 'Yakını olduğum kişi: 6 haneli eşleşme kodu ile bağlanma', src: '/media/essa/eslesme-kodu.jpg' },
+      { type: 'image', frame: 'phone', alt: 'Refakatçi davet kodu: 24 saat geçerli, tek kullanımlık kod', src: '/media/essa/davet-kodu.jpg' },
+      { type: 'image', frame: 'phone', alt: 'Konum ekranı: harita üzerinde anlık konum', src: '/media/essa/konum.jpg' },
     ],
     links: [
       { label: 'App Store', href: '' }, // TODO: Essa App Store linki

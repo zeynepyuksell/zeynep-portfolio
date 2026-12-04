@@ -2,7 +2,7 @@ import { motion, useScroll, useMotionValueEvent } from 'framer-motion'
 import { useState } from 'react'
 
 const links = [
-  { href: '/#projeler', label: 'Projeler', mobile: true },
+  { href: '/#projeler', label: 'İşlerim', mobile: true },
   { href: '/#yetenekler', label: 'Yetenekler', mobile: false },
   { href: '/#deneyim', label: 'Deneyim & Eğitim', mobile: false },
   { href: '/#iletisim', label: 'İletişim', mobile: true },

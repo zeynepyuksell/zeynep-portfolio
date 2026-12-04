@@ -41,6 +41,9 @@ export default function ProjectDetail({ project, onClose, onNavigate }: Props) {
 
   const media = project.media.filter((m) => m.src)
   const phoneMedia = media.filter((m) => m.frame === 'phone')
+  // 2'den fazla telefon ekranı varsa tam genişlikte kaydırılabilir galeri olarak gösterilir
+  const phoneGallery = phoneMedia.length > 2
+  const sidePhones = phoneGallery ? [] : phoneMedia
   const wideMedia = media.filter((m) => m.frame !== 'phone')
   const links = (project.links ?? []).filter((l) => l.href)
   const metrics = project.metrics ?? []
@@ -74,7 +77,7 @@ export default function ProjectDetail({ project, onClose, onNavigate }: Props) {
           onClick={onClose}
           className="text-sm font-semibold text-paper/85 hover:text-sun"
         >
-          ← Projelere dön
+          ← İşlerime dön
         </button>
         <span className={`rounded-full px-3 py-1 font-mono text-xs text-ink ${kindBg[project.kind]}`}>
           {project.category}
@@ -146,8 +149,22 @@ export default function ProjectDetail({ project, onClose, onNavigate }: Props) {
           </section>
         )}
 
-        {/* Rolüm + stack solda, telefon ekranları sağda */}
-        <section className={`mt-20 grid gap-14 ${phoneMedia.length > 0 ? 'md:grid-cols-[1.3fr_1fr]' : 'md:grid-cols-[1.4fr_1fr]'}`}>
+        {phoneGallery && (
+          <section className="mt-20" aria-label="Uygulama ekranları">
+            <h2 className="eyebrow">[ uygulama ekranları — kaydır → ]</h2>
+            <div className="-mx-6 mt-6 flex snap-x snap-mandatory gap-6 overflow-x-auto px-6 pb-4 md:-mx-10 md:px-10">
+              {phoneMedia.map((m) => (
+                <div key={m.src} className="snap-start">
+                  <MediaSlot item={m} />
+                  <p className="mt-3 w-[220px] text-sm leading-snug text-paper/70 md:w-[260px]">{m.alt}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Rolüm + stack solda, (az sayıda) telefon ekranı sağda */}
+        <section className={`mt-20 grid gap-14 ${sidePhones.length > 0 ? 'md:grid-cols-[1.3fr_1fr]' : 'md:grid-cols-[1.4fr_1fr]'}`}>
           <div>
             <h2 className="eyebrow">[ rolüm & yaptıklarım ]</h2>
             <ol className="mt-6 space-y-5">
@@ -169,9 +186,9 @@ export default function ProjectDetail({ project, onClose, onNavigate }: Props) {
             </ul>
           </div>
 
-          {phoneMedia.length > 0 && (
+          {sidePhones.length > 0 && (
             <div className="flex flex-wrap justify-center gap-8 md:sticky md:top-24 md:self-start">
-              {phoneMedia.map((m) => (
+              {sidePhones.map((m) => (
                 <MediaSlot key={m.src} item={m} />
               ))}
             </div>
