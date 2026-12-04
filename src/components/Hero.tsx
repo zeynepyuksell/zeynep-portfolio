@@ -89,7 +89,7 @@ export default function Hero() {
 
           {/* İsim = sayfanın ana başlığı */}
           <motion.h1
-            className="headline mt-6 text-[17vw] !leading-[1.08] text-paper sm:text-[13vw] md:text-[7.4vw] xl:text-[108px]"
+            className="headline mt-6 text-[17vw] !leading-[1.2] text-paper sm:text-[13vw] md:text-[7.4vw] xl:text-[108px]"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease, delay: 0.1 }}
