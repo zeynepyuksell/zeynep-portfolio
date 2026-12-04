@@ -2,23 +2,25 @@ import type { Project } from '../types'
 
 /**
  * Tüm proje içeriği burada. Metinleri, linkleri ve medya yollarını buradan düzenle.
- * Medya: dosyayı public/media/<id>/ içine koy, sonra ilgili `src` alanını doldur.
- * Örn: src: '/media/essa/ekran-kaydi.mp4'
+ * - Sıra önemli: yazılım projeleri önce gelir.
+ * - Renk `kind` alanından gelir: 'kod' = mavi (yazılım), 'icerik' = pembe (dijital pazarlama).
+ * - Medya: dosyayı public/media/<id>/ içine koy, sonra ilgili `src` alanını doldur.
+ * - Linkler: href boş bırakılan link sitede gösterilmez.
+ * - metrics: [{ value: '10K+', label: 'indirme' }] gibi sonuçlar eklenirse detayda görünür.
  */
 export const projects: Project[] = [
   {
     id: 'essa',
     kind: 'kod',
-    color: 'tomato',
-    category: 'Mobil Uygulama · Yayında',
+    category: 'Mobil uygulama · Yayında',
     title: 'Essa Digital',
     titleLang: 'en',
-    tagline: 'App Store & Google Play’de yayında dijital companion uygulaması',
+    tagline: 'Sağlık ve güvenlik asistanı — App Store & Google Play’de yayında',
     org: 'JuniusTech',
     role: 'Mobile Developer',
     period: 'Eki 2025 – Haz 2026',
     summary:
-      'App Store ve Google Play’de yayında olan cross-platform dijital companion uygulaması. Özellik geliştirmeden bildirim altyapısına, mağaza yayınından bakıma kadar uygulamanın tüm yaşam döngüsünde çalıştım.',
+      'App Store ve Google Play’de yayında olan cross-platform sağlık ve güvenlik asistanı (dijital refakatçi) uygulaması. Özellik geliştirmeden bildirim altyapısına, mağaza yayınından bakıma kadar uygulamanın tüm yaşam döngüsünde çalıştım.',
     highlights: [
       'React Native, Expo ve TypeScript ile production özellikleri geliştirdim ve bakımını yaptım.',
       'FCM v1 ile push notification akışını ve arka plan konum servislerini entegre ettim.',
@@ -44,15 +46,15 @@ export const projects: Project[] = [
       // Ekran kaydı eklemek için: { type: 'video', frame: 'phone', alt: 'Essa ekran kaydı', src: '/media/essa/ekran-kaydi.mp4' },
     ],
     links: [
-      // { label: 'App Store', href: 'https://apps.apple.com/...' },
-      // { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=...' },
+      { label: 'App Store', href: '' }, // TODO: Essa App Store linki
+      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.faruktechq.essadigital' },
     ],
+    metrics: [{ value: '100+', label: 'Google Play indirmesi' }],
   },
   {
     id: 'evim',
     kind: 'kod',
-    color: 'fern',
-    category: 'Mobil Uygulama · Ekip Stajı',
+    category: 'Mobil uygulama · Ekip stajı',
     title: 'Evim',
     tagline: 'Emlak ilanlarını keşfetmek için mobil uygulama',
     org: 'OnlyJS & Yazılım.xyz',
@@ -72,11 +74,11 @@ export const projects: Project[] = [
       { type: 'image', frame: 'phone', alt: 'Evim karşılama ekranı — “Hadi Başlayalım”', src: '/media/evim/acilis.jpg' },
       // Ekran kaydı eklemek için: { type: 'video', frame: 'phone', alt: 'Evim ekran kaydı', src: '/media/evim/ekran-kaydi.mp4' },
     ],
+    links: [{ label: 'GitHub', href: '' }], // TODO: Evim repo linki (varsa)
   },
   {
     id: 'okuyucu-kulubu',
     kind: 'kod',
-    color: 'sun',
     category: 'Full-Stack · AI-assisted',
     title: 'Okuyucu Kulübü',
     org: 'Kişisel proje',
@@ -100,12 +102,15 @@ export const projects: Project[] = [
         src: '/media/okuyucu-kulubu/arayuz.jpg',
       },
     ],
+    links: [
+      { label: 'GitHub', href: '' }, // TODO: Okuyucu Kulübü repo linki
+      { label: 'Canlı demo', href: '' }, // TODO: varsa demo linki
+    ],
   },
   {
     id: 'invora',
     kind: 'icerik',
-    color: 'sky',
-    category: 'Marka · Tanıtım Videosu',
+    category: 'Marka · Tanıtım videosu',
     title: 'Invora Digital',
     titleLang: 'en',
     tagline: 'Ajansın ürünlerini tek akışta anlatan marka tanıtım videosu',
@@ -133,12 +138,11 @@ export const projects: Project[] = [
   {
     id: 'udes',
     kind: 'icerik',
-    color: 'grape',
-    category: 'Sosyal Medya · Video',
+    category: 'Sosyal medya · Video',
     title: 'UDES',
     tagline: 'Deneyimsel öğrenme platformu için Reels ve reklam içerikleri',
     org: 'Invora Digital',
-    role: 'İçerik & Video Üretimi',
+    role: 'Dijital pazarlama · Video',
     summary:
       'udesedu.com — deneyimsel öğrenme ve eğitim platformu için LinkedIn, Instagram ve Facebook içerik kurgusu, tanıtım videoları ve görsel pazarlama varlıkları.',
     highlights: [
@@ -162,13 +166,12 @@ export const projects: Project[] = [
   {
     id: 'marginlane',
     kind: 'icerik',
-    color: 'rose',
-    category: 'Sosyal Medya · Görsel',
+    category: 'Sosyal medya · Görsel',
     title: 'MarginLane',
     titleLang: 'en',
     tagline: 'Ürün eşleştirme ve 14 günlük deneme sunumu için kampanya içerikleri',
     org: 'Invora Digital',
-    role: 'İçerik & Görsel Tasarım',
+    role: 'Dijital pazarlama · Görsel tasarım',
     summary:
       'Ürün eşleştirme özelliği ve 14 günlük deneme sunumuyla öne çıkan MarginLane için sosyal medya içerikleri, tanıtım videoları ve görsel varlıklar.',
     highlights: [
@@ -191,12 +194,11 @@ export const projects: Project[] = [
   {
     id: 'sinavteshis',
     kind: 'icerik',
-    color: 'tomato',
-    category: 'Sosyal Medya · Video',
+    category: 'Sosyal medya · Video',
     title: 'SınavTeşhis',
     tagline: 'Adaylar için yapay zeka destekli analiz ve rapor platformu',
     org: 'Invora Digital',
-    role: 'İçerik & Video Üretimi',
+    role: 'Dijital pazarlama · Video',
     summary:
       'sinavteshis.com — sınava hazırlanan adaylara yapay zeka destekli analiz, kişiselleştirilmiş rapor ve panel takibi sunan platform için tanıtım içerikleri.',
     highlights: [

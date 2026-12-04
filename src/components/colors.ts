@@ -1,24 +1,27 @@
+import type { ProjectKind } from '../types'
+
 /**
- * Tailwind sınıfları derleme anında taranır; dinamik `bg-${x}` çalışmaz.
- * Bu yüzden renk → sınıf eşlemesi burada sabit duruyor.
+ * Renk = kategori. Yazılım işleri mavi, dijital pazarlama işleri pembe.
+ * Tailwind sınıfları derleme anında tarandığı için burada sabit duruyor.
+ * İki renkte de metin koyu (ink) — kontrast AA seviyesinin üstünde.
  */
-export const bgClass: Record<string, string> = {
-  tomato: 'bg-tomato',
-  fern: 'bg-fern',
-  rose: 'bg-rose',
-  sky: 'bg-sky',
-  sun: 'bg-sun',
-  grape: 'bg-grape',
-  paper: 'bg-paper',
+export const kindBg: Record<ProjectKind, string> = {
+  kod: 'bg-sky',
+  icerik: 'bg-rose',
 }
 
-/** Renkli zemin üzerinde okunacak metin rengi */
-export const onColor: Record<string, string> = {
-  tomato: 'text-paper',
-  fern: 'text-paper',
-  rose: 'text-ink',
-  sky: 'text-ink',
-  sun: 'text-ink',
-  grape: 'text-paper',
-  paper: 'text-ink',
+export const kindDot: Record<ProjectKind, string> = {
+  kod: 'bg-sky',
+  icerik: 'bg-rose',
+}
+
+export const kindLabel: Record<ProjectKind, string> = {
+  kod: 'Yazılım',
+  icerik: 'Dijital pazarlama',
+}
+
+/** Kapak görselinin WebP sürümleri: kapak.jpg → kapak-480.webp, kapak-800.webp */
+export function coverSet(cover: string) {
+  const base = cover.replace(/\.(jpe?g|png)$/i, '')
+  return `${base}-480.webp 480w, ${base}-800.webp 800w`
 }

@@ -8,13 +8,10 @@ export default {
         coal: '#1A1816',     // ikincil yüzey
         paper: '#F2EBDD',    // not kağıdı / açık metin
         muted: '#8C857B',
-        // bilet renkleri — düz, gradyansız
-        tomato: '#E2452F',
-        fern: '#2F9A55',
+        // Renk = anlam: sky = yazılım, rose = dijital pazarlama, sun = vurgu
         rose: '#E8509B',
         sky: '#3DB3DA',
         sun: '#F4C534',
-        grape: '#6A42D6',
       },
       fontFamily: {
         display: ['Anton', 'Impact', 'sans-serif'],

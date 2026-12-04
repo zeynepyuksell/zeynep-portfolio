@@ -21,7 +21,7 @@
   }
   /* Küçük mono etiket: [bölüm adı] */
   .eyebrow {
-    @apply font-mono text-[11px] uppercase tracking-[0.18em] text-muted;
+    @apply font-mono text-xs uppercase tracking-[0.14em] text-muted;
   }
   /* Not defteri çizgileri */
   .ruled {

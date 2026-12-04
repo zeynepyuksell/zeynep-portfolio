@@ -2,10 +2,10 @@ import { motion, useScroll, useMotionValueEvent } from 'framer-motion'
 import { useState } from 'react'
 
 const links = [
-  { href: '#biletler', label: 'Biletler' },
-  { href: '#repertuvar', label: 'Repertuvar' },
-  { href: '#gecmis', label: 'Geçmiş' },
-  { href: '#iletisim', label: 'İletişim' },
+  { href: '/#projeler', label: 'Projeler', mobile: true },
+  { href: '/#yetenekler', label: 'Yetenekler', mobile: false },
+  { href: '/#deneyim', label: 'Deneyim & Eğitim', mobile: false },
+  { href: '/#iletisim', label: 'İletişim', mobile: true },
 ]
 
 export default function Nav() {
@@ -22,17 +22,14 @@ export default function Nav() {
         solid ? 'bg-ink/90 backdrop-blur-sm' : 'bg-transparent'
       }`}
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
-        <a href="#top" className="headline text-2xl text-paper" aria-label="Başa dön">
+      <nav aria-label="Ana menü" className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10">
+        <a href="/" className="headline text-2xl text-paper" aria-label="Zeynepnur Yüksel — ana sayfa">
           ZY<span className="text-sun">.</span>
         </a>
-        <ul className="flex gap-4 sm:gap-5 md:gap-9">
+        <ul className="flex gap-5 md:gap-9">
           {links.map((l) => (
-            <li key={l.href} className={l.href === '#iletisim' ? '' : 'hidden sm:block'}>
-              <a
-                href={l.href}
-                className="font-mono text-[11px] uppercase tracking-[0.16em] text-paper/70 transition-colors hover:text-sun"
-              >
+            <li key={l.href} className={l.mobile ? '' : 'hidden sm:block'}>
+              <a href={l.href} className="text-sm text-paper/80 transition-colors hover:text-sun">
                 {l.label}
               </a>
             </li>

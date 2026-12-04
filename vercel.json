@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/projeler/:path*", "destination": "/index.html" }]
+}
