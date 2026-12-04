@@ -46,10 +46,12 @@ export const about = {
 }
 
 /** Yetenekler — sitedeki tek teknoloji listesi */
-export const skillSets: { title: string; lang: 'tr' | 'en'; items: string[] }[] = [
+/** color: sky = yazılım, sun = backend, rose = tasarım/pazarlama, paper = AI */
+export const skillSets: { title: string; lang: 'tr' | 'en'; color: 'sky' | 'sun' | 'rose' | 'paper'; items: string[] }[] = [
   {
     title: 'Mobile & Frontend',
     lang: 'en',
+    color: 'sky',
     items: [
       'React Native', 'Expo', 'TypeScript', 'React Navigation', 'Zustand', 'React Hooks',
       'react-hook-form', 'NativeWind', 'Tailwind CSS', 'Next.js', 'Vite', 'HTML / CSS / JS',
@@ -58,11 +60,13 @@ export const skillSets: { title: string; lang: 'tr' | 'en'; items: string[] }[] 
   {
     title: 'Backend · AI-assisted',
     lang: 'en',
+    color: 'sun',
     items: ['Node.js', 'Express', 'Prisma', 'Bun', 'PostgreSQL', 'Firebase / Firestore', 'Docker', 'Postman', 'Git & GitHub'],
   },
   {
     title: 'Tasarım & video',
     lang: 'tr',
+    color: 'rose',
     items: [
       'Figma — Auto Layout, Components, Variants',
       'Design Systems & Developer Handoff',
@@ -72,6 +76,7 @@ export const skillSets: { title: string; lang: 'tr' | 'en'; items: string[] }[] 
   {
     title: 'AI iş akışı',
     lang: 'tr',
+    color: 'paper',
     items: ['Cursor', 'AntiGravity IDE', 'Claude'],
   },
 ]

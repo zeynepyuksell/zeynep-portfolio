@@ -50,7 +50,7 @@ export const projects: Project[] = [
       { type: 'image', frame: 'phone', alt: 'Konum ekranı: harita üzerinde anlık konum', src: '/media/essa/konum.jpg' },
     ],
     links: [
-      { label: 'App Store', href: '' }, // TODO: Essa App Store linki
+      { label: 'App Store', href: 'https://apps.apple.com/tr/app/essa-digital/id6757752867' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.faruktechq.essadigital' },
     ],
     metrics: [{ value: '100+', label: 'Google Play indirmesi' }],
