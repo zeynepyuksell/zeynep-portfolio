@@ -17,7 +17,7 @@
 @layer components {
   /* Kalın, sıkışık editoryal başlık */
   .headline {
-    @apply font-display uppercase leading-[0.86] tracking-tightest;
+    @apply font-display uppercase leading-[0.98] tracking-tightest;
   }
   /* Küçük mono etiket: [bölüm adı] */
   .eyebrow {

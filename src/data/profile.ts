@@ -25,7 +25,7 @@ export const profile = {
   },
 }
 
-/** Sürüklenebilir sticker'lar: "şu an çaldıklarım" */
+/** Sürüklenebilir sticker'lar: "kullandığım araçlar" */
 export const stickers = [
   { label: 'React Native', color: 'sky' },
   { label: 'TypeScript', color: 'grape' },

@@ -19,9 +19,9 @@ export default function About() {
     <section className="mx-auto max-w-7xl px-6 py-32 md:px-10 md:py-44">
       <div className="grid gap-20 md:grid-cols-[1fr_1.1fr] md:items-center">
         <div>
-          <p className="eyebrow">[ şu an çaldıklarım ]</p>
+          <p className="eyebrow">[ kullandığım araçlar ]</p>
           <h2 className="headline mt-5 text-6xl text-paper md:text-7xl">
-            Kod + içerik,
+            Yazılım + pazarlama,
             <br />
             aynı sahnede
           </h2>

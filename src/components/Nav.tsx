@@ -26,9 +26,9 @@ export default function Nav() {
         <a href="#top" className="headline text-2xl text-paper" aria-label="Başa dön">
           ZY<span className="text-sun">.</span>
         </a>
-        <ul className="flex gap-5 md:gap-9">
+        <ul className="flex gap-4 sm:gap-5 md:gap-9">
           {links.map((l) => (
-            <li key={l.href}>
+            <li key={l.href} className={l.href === '#iletisim' ? '' : 'hidden sm:block'}>
               <a
                 href={l.href}
                 className="font-mono text-[11px] uppercase tracking-[0.16em] text-paper/70 transition-colors hover:text-sun"

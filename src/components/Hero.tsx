@@ -99,7 +99,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p
-            className="mt-8 max-w-md text-lg leading-relaxed text-paper/70"
+            className="mt-10 max-w-md text-lg leading-relaxed text-paper/70"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.35 }}
